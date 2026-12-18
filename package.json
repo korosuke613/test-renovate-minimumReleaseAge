@@ -19,6 +19,6 @@
   "dependencies": {
     "@types/lodash": "4.17.19",
     "@types/openui5": "1.154.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
